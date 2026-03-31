@@ -1,0 +1,100 @@
+
+# ------------------------------
+# SECURITY & SECRETS
+# ------------------------------
+# Access tokens and secret keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+*.jks
+*.p12
+*.pfx
+
+# Google / Firebase Secrets
+google-services.json
+GoogleService-Info.plist
+serviceAccountKey.json
+serviceAccountKey*.json
+secrets.json
+
+# ------------------------------
+# DEPENDENCIES
+# ------------------------------
+node_modules/
+.pnp
+.pnp.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ------------------------------
+# EXPO & REACT NATIVE
+# ------------------------------
+.expo/
+.expo-shared/
+web-build/
+dist/
+
+# Expo: metro bundler
+.metro-cache/
+.metro-health-check*
+
+# Expo: TypeScript
+*.tsbuildinfo
+
+# ------------------------------
+# NATIVE GENERATED FILES (PREBUILD)
+# ------------------------------
+# If you are using Expo Prebuild (CNG), you typically ignore android/ios
+# as they are generated on the fly.
+/android/
+/ios/
+
+# If you were tracking them, you would exclude build folders instead:
+# android/build/
+# android/app/build/
+# ios/build/
+# ios/Pods/
+
+# ------------------------------
+# BUILD OUTPUTS
+# ------------------------------
+build/
+*.apk
+*.aab
+*.app
+*.bundle
+
+# ------------------------------
+# IDE & EDITOR
+# ------------------------------
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.iml
+
+# ------------------------------
+# SYSTEM & OS
+# ------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ------------------------------
+# LOGS & TEMPORARY
+# ------------------------------
+*.log
+tmp/
+temp/
+coverage/
+.history/
+
+# ------------------------------
+# ------------------------------
+.agent/
+*_artifact_*
